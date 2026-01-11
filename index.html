@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Super Over Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="stadium">
+    <div class="card">
+
+      <h1>🏏 SUPER OVER</h1>
+      <p class="subtitle">Cricket Tie-Breaker Game</p>
+
+      <button id="tossBtn" onclick="toss()">🪙 Toss</button>
+      <h3 id="tossResult"></h3>
+
+      <!-- Bat / Bowl choice -->
+      <div id="choice" style="display:none;">
+        <p>Choose your option</p>
+        <button onclick="chooseBat()">Batting</button>
+        <button onclick="chooseBowl()">Bowling</button>
+      </div>
+
+      <div class="scoreboard">
+        <h2 id="battingTeam">---</h2>
+
+        <div class="stats">
+          <div>
+            <p>Balls</p>
+            <span id="balls">0</span>/6
+          </div>
+          <div>
+            <p>Runs</p>
+            <span id="runs">0</span>
+          </div>
+        </div>
+
+        <button id="playBtn" onclick="playBall()" disabled>
+          🏏 Play Ball
+        </button>
+      </div>
+
+      <h2 id="finalResult" class="result"></h2>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
